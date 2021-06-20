@@ -1,18 +1,18 @@
-*REGISTER/LOGIN*
+*REGISTER/LOGIN
  Al entrar al servidor por primera vez tendrás que registrarte, cada vez que entres de nuevo tendrás que logearte. Esto está para que los jugadores con cuentas no-premium no corran peligro de que alguien entre con su nombre.
 
-* /register (contraseña) (contraseña) > Te registra en el servidor, se recomienda utilizar una contraseña nueva.
+ * /register (contraseña) (contraseña) > Te registra en el servidor, se recomienda utilizar una contraseña nueva.
 
-* /login (contraseña) > Te logea en el servidor.
+ * /login (contraseña) > Te logea en el servidor.
 
-*SPAWN*
+*SPAWN
  En el spawn están casi todas las formas de obtener las distintas caraterísticas custom del servidor (mesas para obtener encantamientos especiales, pactos demoniacos y divinos, etc.) A demás es una zona segura donde hacer intercambios con otros jugadores.
 
-* /spawn > Te teletransporta al Spawn.
+ * /spawn > Te teletransporta al Spawn.
 
-*HOME*
+*HOME
  El sistema de Home está implementado para poder volver a tu base desde el spawn, seguirás teniendo que viajar entre zonas mediante medios vanilla.
 
-* /sethome > Establece un hogar.
+ * /sethome > Establece un hogar.
 
 * /home > Te teletransporta hacia tu home.
