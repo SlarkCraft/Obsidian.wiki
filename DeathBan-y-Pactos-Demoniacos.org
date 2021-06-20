@@ -15,8 +15,11 @@ El objetivo de los death-bans es añadir dificultad, ahora morir puede significa
  Única forma de obtener vidas extra y reducciones de death-ban. Puedes obtener:
  * *Pacto Simple* : +1 vida.
  * *Señor de la Muerte I* : +1 vida y rango Señor de la Muerte I por 2 semanas (reducción del 50% de death-ban, 6h).
+ [[https://user-images.githubusercontent.com/86186869/122670936-b6775080-d1c4-11eb-8fc2-65504b20cdbe.png]]
  * *Señor de la Muerte II* : +1 vida y rango Señor de la Muerte II por 4 días (reducción del 95% de death-ban, 40min).
- * *Señor de la Muerte III* : +1 vida y rango Señor de la Muerte III por 2 dias (reducción del 100% de death-ban).====
+ [[https://discord.com/channels/698201468645146795/698631802574602390/856121469289496606]]
+ * *Señor de la Muerte III* : +1 vida y rango Señor de la Muerte III por 2 dias (reducción del 100% de death-ban).
+ [[https://user-images.githubusercontent.com/86186869/122670936-b6775080-d1c4-11eb-8fc2-65504b20cdbe.png]]
  * *Kubikiribōchō* : Espada legendaria.
  [[https://user-images.githubusercontent.com/86186869/122670816-2afdbf80-d1c4-11eb-9dbe-641f14c9876e.png]]
 
