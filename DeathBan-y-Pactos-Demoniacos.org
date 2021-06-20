@@ -12,8 +12,7 @@ El objetivo de los death-bans es añadir dificultad, ahora morir puede significa
  * /revive (jugador) > Sacrifica una vida para revivir a un jugador. Si solo tienes 1 vida te death-banea.
 
 * PACTOS DEMONIACOS
-
- En el /spawn hay una mesa de Pactos Demoniacos en la que puedes obtener:
+ Única forma de obtener vidas extra y reducciones de death-ban. Puedes obtener:
  * Pacto Simple: +1 vida.
  * Señor de la Muerte I : +1 vida y rango Señor de la Muerte I por 2 semanas (reducción del 50% de death-ban, 6h).
  * Señor de la Muerte II : +1 vida y rango Señor de la Muerte II por 4 días (reducción del 95% de death-ban, 40min).
