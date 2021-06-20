@@ -1,6 +1,7 @@
-* **INFO **
- En el servidor tendrás un numero limitado de vidas (3), si pierdes todas tus vidas serás banead@ durante 12h. Cuando se acabe el "death-ban" volverás a tener 3 vidas. 
- El objetivo de los death-bans es añadir dificultad, ahora morir puede significar más que perder todas tus cosas.
+* INFO
+ 
+En el servidor tendrás un numero limitado de vidas (3), si pierdes todas tus vidas serás banead@ durante 12h. Cuando se acabe el "death-ban" volverás a tener 3 vidas. 
+El objetivo de los death-bans es añadir dificultad, ahora morir puede significar más que perder todas tus cosas.
  
 * **COMANDOS**
 
