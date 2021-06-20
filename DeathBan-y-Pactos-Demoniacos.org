@@ -14,24 +14,10 @@ El objetivo de los death-bans es añadir dificultad, ahora morir puede significa
 * PACTOS DEMONIACOS
 
  En el /spawn hay una mesa de Pactos Demoniacos en la que puedes obtener:
- #+BEGIN_QUOTE
-* Pacto Simple: +1 vida.
-
-#+END_QUOTE
-#+BEGIN_QUOTE
+ * Pacto Simple: +1 vida.
  * Señor de la Muerte I : +1 vida y rango Señor de la Muerte I por 2 semanas (reducción del 50% de death-ban, 6h).
-
-#+END_QUOTE
-#+BEGIN_QUOTE
  * Señor de la Muerte II : +1 vida y rango Señor de la Muerte II por 4 días (reducción del 95% de death-ban, 40min).
-
-#+END_QUOTE
-#+BEGIN_QUOTE
- * Señor de la Muerte III : +1 vida y rango Señor de la Muerte III por 2 dias (reducción del 100% de death-ban).
-
-#+END_QUOTE
-#+BEGIN_QUOTE
+ * Señor de la Muerte III : +1 vida y rango Señor de la Muerte III por 2 dias (reducción del 100% de death-ban).====
  * Kubikiribōchō : Espada legendaria.
-#+END_QUOTE
 
  
