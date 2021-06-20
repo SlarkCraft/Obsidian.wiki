@@ -15,4 +15,4 @@
 
  * /sethome > Establece un hogar.
 
-* /home > Te teletransporta hacia tu home.
+ * /home > Te teletransporta hacia tu home.
